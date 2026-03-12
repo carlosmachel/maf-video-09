@@ -97,7 +97,7 @@ app.MapGet("/mcp-server", async (
         
         var clientTransport = new HttpClientTransport(new HttpClientTransportOptions
         {
-            Endpoint = new Uri("https://localhost:7223/mcp"),
+            Endpoint = new Uri("http://localhost:5294/mcp"),
             Name = "Echo Mcp Client"
         });
 
@@ -180,6 +180,6 @@ app.MapGet("/agent-as-mcp-server", async (
             session = serializedResponse
         });
     })
-    .WithName("McpServerSample");
+    .WithName("AgentMcpServer");
 
 app.Run();
